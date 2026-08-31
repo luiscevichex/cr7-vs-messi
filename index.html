@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CR7 VS MESSI - EL DEBATE</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #050505;
+            color: white;
+        }
+
+        /* =========================
+           PORTADA
+        ========================= */
+
+        .hero {
+            min-height: 720px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    rgba(0,0,0,0.35),
+                    rgba(120,0,0,0.9)
+                ),
+                url("https://images2.minutemediacdn.com/image/upload/c_crop%2Cw_5271%2Ch_2964%2Cx_0%2Cy_82/c_fill%2Cw_1200%2Car_4%3A3%2Cf_auto%2Cq_auto%2Cg_auto/images/GettyImages/mmsport/90min_fr_international_web/01h8pjezbgwb598944hy.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            border-bottom: 5px solid #ff0000;
+        }
+
+        .hero-content {
+            animation: aparecer 2s ease;
+        }
+
+        .hero h1 {
+            font-size: 85px;
+            margin: 0;
+
+            color: white;
+
+            text-shadow:
+                0 0 10px red,
+                0 0 30px red,
+                0 0 60px black;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            color: #ffcc00;
+
+            text-shadow: 0 0 15px black;
+        }
+
+        .hero p {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .siuuu {
+            color: #ff0000;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        /* =========================
+           ANIMACION
+        ========================= */
+
+        @keyframes aparecer {
+
+            from {
+                opacity: 0;
+                transform: scale(0.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
+        @keyframes fuego {
+
+            0% {
+                text-shadow: 0 0 5px red;
+            }
+
+            50% {
+                text-shadow:
+                    0 0 20px red,
+                    0 0 40px orange;
+            }
+
+            100% {
+                text-shadow: 0 0 5px red;
+            }
+
+        }
+
+        /* =========================
+           MENU
+        ========================= */
+
+        nav {
+            position: sticky;
+            top: 0;
+
+            z-index: 100;
+
+            background: #090909;
+
+            padding: 18px;
+
+            text-align: center;
+
+            border-bottom: 2px solid red;
+
+            box-shadow: 0 0 20px red;
+        }
+
+        nav a {
+            color: white;
+
+            text-decoration: none;
+
+            margin: 0 15px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff0000;
+
+            text-shadow: 0 0 10px red;
+        }
+
+        /* =========================
+           SECCIONES
+        ========================= */
+
+        section {
+            max-width: 1100px;
+
+            margin: auto;
+
+            padding: 70px 20px;
+        }
+
+        h2 {
+            text-align: center;
+
+            font-size: 42px;
+
+            color: #ffcc00;
+
+            animation: fuego 2s infinite;
+        }
+
+        p {
+            font-size: 19px;
+
+            line-height: 1.7;
+        }
+
+        /* =========================
+           FRASE
+        ========================= */
+
+        .frase {
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #300000,
+                    #900000,
+                    #200000
+                );
+
+            padding: 60px 30px;
+
+            border-radius: 20px;
+
+            border: 2px solid red;
+
+            box-shadow:
+                0 0 20px red,
+                inset 0 0 30px black;
+        }
+
+        .frase h2 {
+            color: white;
+
+            font-size: 45px;
+        }
+
+        .frase strong {
+            color: #ffcc00;
+        }
+
+        /* =========================
+           TARJETAS
+        ========================= */
+
+        .tarjetas {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            width: 300px;
+
+            padding: 30px;
+
+            background: #111;
+
+            border: 2px solid #333;
+
+            border-radius: 15px;
+
+            transition: 0.4s;
+
+            box-shadow: 0 0 10px black;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-12px) scale(1.03);
+
+            border-color: red;
+
+            box-shadow:
+                0 0 15px red,
+                0 0 35px rgba(255,0,0,0.4);
+        }
+
+        .tarjeta h3 {
+            color: #ff0000;
+
+            font-size: 25px;
+        }
+
+        /* =========================
+           COMPARACION
+        ========================= */
+
+        .comparacion {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            flex-wrap: wrap;
+        }
+
+        .jugador {
+            width: 400px;
+
+            padding: 30px;
+
+            border-radius: 20px;
+
+            text-align: center;
+        }
+
+        .cr7 {
+            background:
+                linear-gradient(
+                    135deg,
+                    #350000,
+                    #b00000
+                );
+
+            border: 3px solid red;
+
+            box-shadow: 0 0 30px red;
+        }
+
+        .messi {
+            background:
+                linear-gradient(
+                    135deg,
+                    #111,
+                    #333
+                );
+
+            border: 3px solid #555;
+
+            opacity: 0.75;
+        }
+
+        .jugador h3 {
+            font-size: 35px;
+        }
+
+        .cr7 h3 {
+            color: #ffcc00;
+        }
+
+        .messi h3 {
+            color: #aaa;
+        }
+
+        .punto {
+            padding: 12px;
+
+            margin: 10px 0;
+
+            background: rgba(0,0,0,0.4);
+
+            border-radius: 8px;
+        }
+
+        /* =========================
+           GALERIA
+        ========================= */
+
+        .galeria {
+            text-align: center;
+        }
+
+        .imagenes {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+        }
+
+        .foto {
+            width: 320px;
+
+            background: #111;
+
+            border-radius: 15px;
+
+            overflow: hidden;
+
+            border: 2px solid #333;
+
+            transition: 0.4s;
+        }
+
+        .foto:hover {
+            transform: scale(1.07);
+
+            border-color: red;
+
+            box-shadow: 0 0 30px red;
+        }
+
+        .foto img {
+            width: 100%;
+
+            height: 230px;
+
+            object-fit: cover;
+
+            display: block;
+        }
+
+        .foto h3 {
+            padding: 15px;
+
+            margin: 0;
+
+            color: #ffcc00;
+        }
+
+        /* =========================
+           BOTON
+        ========================= */
+
+        button {
+            margin-top: 20px;
+
+            padding: 18px 35px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: #ffcc00;
+
+            color: black;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+
+            background: white;
+
+            box-shadow: 0 0 25px white;
+        }
+
+        /* =========================
+           FINAL
+        ========================= */
+
+        .final {
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #600000,
+                    #120000
+                );
+
+            border-top: 3px solid red;
+
+            border-bottom: 3px solid red;
+
+            padding: 80px 20px;
+        }
+
+        .final h2 {
+            font-size: 60px;
+
+            color: white;
+        }
+
+        .final .grande {
+            font-size: 30px;
+
+            color: #ffcc00;
+
+            font-weight: bold;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            text-align: center;
+
+            padding: 35px;
+
+            background: black;
+
+            color: #777;
+        }
+
+        /* =========================
+           CELULAR
+        ========================= */
+
+        @media(max-width: 700px) {
+
+            .hero h1 {
+                font-size: 48px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            nav a {
+                display: inline-block;
+
+                margin: 5px;
+
+                font-size: 13px;
+            }
+
+            .jugador {
+                width: 95%;
+            }
+
+            .final h2 {
+                font-size: 40px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         PORTADA
+    ========================= -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <h1>CR7 🐐</h1>
+
+            <h2>EL JEFE DEL FÚTBOL</h2>
+
+            <p>
+                ¿MESSI? BUEN JUGADOR.<br>
+                ¿CRISTIANO? OTRA CATEGORÍA.
+            </p>
+
+            <div class="siuuu">
+                SIUUUUUUUUUU 🔥
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <nav>
+
+        <a href="#argumentos">ARGUMENTOS</a>
+
+        <a href="#comparacion">COMPARACIÓN</a>
+
+        <a href="#momentos">MOMENTOS</a>
+
+        <a href="#final">FINAL</a>
+
+    </nav>
+
+
+    <!-- FRASE -->
+
+    <section>
+
+        <div class="frase">
+
+            <h2>
+                🐐 EL DEBATE EMPIEZA AQUÍ
+            </h2>
+
+            <p>
+                Esta página defiende una opinión:
+                <strong>CRISTIANO RONALDO ES EL MEJOR.</strong>
+            </p>
+
+            <p>
+                No por suerte. No por casualidad.
+                Por años de trabajo, goles, disciplina,
+                títulos y actuaciones inolvidables.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ARGUMENTOS -->
+
+    <section id="argumentos">
+
+        <h2>
+            💀 ARGUMENTOS QUE DUELEN
+        </h2>
+
+        <div class="tarjetas">
+
+
+            <div class="tarjeta">
+
+                <h3>⚽ GOLES</h3>
+
+                <p>
+                    Cristiano construyó una carrera legendaria
+                    como goleador y consiguió marcar una cantidad
+                    extraordinaria de goles.
+                </p>
+
+                <p>
+                    Cuando necesitaban goles,
+                    CR7 aparecía.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>🏆 CHAMPIONS</h3>
+
+                <p>
+                    Su historial en la UEFA Champions League
+                    es uno de los argumentos más fuertes de sus
+                    aficionados.
+                </p>
+
+                <p>
+                    No hablamos de partidos cualquiera.
+                    Hablamos de noches europeas.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>💪 MENTALIDAD</h3>
+
+                <p>
+                    Disciplina, entrenamiento y obsesión
+                    por mejorar.
+                </p>
+
+                <p>
+                    La mentalidad competitiva es una de
+                    las marcas registradas de CR7.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>🌎 DIFERENTES LIGAS</h3>
+
+                <p>
+                    Cristiano demostró su capacidad en
+                    diferentes clubes y competiciones.
+                </p>
+
+                <p>
+                    Adaptarse y seguir marcando goles:
+                    eso también cuenta.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>🇵🇹 PORTUGAL</h3>
+
+                <p>
+                    Cristiano se convirtió en una figura
+                    histórica de la selección portuguesa.
+                </p>
+
+                <p>
+                    Su legado con Portugal es parte
+                    fundamental de su historia.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>🔥 LONGEVIDAD</h3>
+
+                <p>
+                    Mantenerse en la élite durante tantos años
+                    requiere una disciplina extraordinaria.
+                </p>
+
+                <p>
+                    CR7 simplemente no sabe rendirse.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPARACION -->
+
+    <section id="comparacion">
+
+        <h2>
+            ⚔️ CR7 VS MESSI
+        </h2>
+
+
+        <div class="comparacion">
+
+
+            <!-- CRISTIANO -->
+
+            <div class="jugador cr7">
+
+                <h3>CRISTIANO 🐐</h3>
+
+                <div class="punto">
+                    💪 Mentalidad competitiva
+                </div>
+
+                <div class="punto">
+                    ⚽ Goleador extraordinario
+                </div>
+
+                <div class="punto">
+                    🏆 Éxito en Europa
+                </div>
+
+                <div class="punto">
+                    🌎 Diferentes equipos
+                </div>
+
+                <div class="punto">
+                    🇵🇹 Leyenda de Portugal
+                </div>
+
+                <div class="punto">
+                    🔥 Longevidad
+                </div>
+
+                <p>
+                    <strong>
+                        RESULTADO: BESTIA COMPETITIVA.
+                    </strong>
+                </p>
+
+            </div>
+
+
+            <!-- MESSI -->
+
+            <div class="jugador messi">
+
+                <h3>MESSI</h3>
+
+                <div class="punto">
+                    ⚽ Gran goleador
+                </div>
+
+                <div class="punto">
+                    🎯 Gran visión de juego
+                </div>
+
+                <div class="punto">
+                    🏆 Muchos títulos
+                </div>
+
+                <div class="punto">
+                    🇦🇷 Leyenda argentina
+                </div>
+
+                <p>
+                    Buenísimo jugador.
+                </p>
+
+                <p>
+                    Pero esta página es
+                    <strong>TEAM CR7.</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALERIA -->
+
+    <section id="momentos" class="galeria">
+
+        <h2>
+            🔥 MOMENTOS DE CR7
+        </h2>
+
+
+        <div class="imagenes">
+
+
+            <div class="foto">
+
+                <img
+                src="https://images2.minutemediacdn.com/image/upload/c_crop%2Cw_5271%2Ch_2964%2Cx_0%2Cy_82/c_fill%2Cw_1200%2Car_4%3A3%2Cf_auto%2Cq_auto%2Cg_auto/images/GettyImages/mmsport/90min_fr_international_web/01h8pjezbgwb598944hy.jpg"
+                alt="Cristiano Ronaldo">
+
+                <h3>
+                    SIUUUU 🔥
+                </h3>
+
+            </div>
+
+
+            <div class="foto">
+
+                <img
+                src="https://media.assettype.com/thequint%2F2016-04%2Fbb825296-d27a-45db-aa89-7362086cb9dd%2FRonaldo-Hero.jpg?rect=0%2C0%2C1821%2C956"
+                alt="Cristiano Ronaldo">
+
+                <h3>
+                    LA MÁQUINA 💪
+                </h3>
+
+            </div>
+
+
+            <div class="foto">
+
+                <img
+                src="https://cdn.corrieredellosport.it/img/1200/675/2016/07/06/223333507-7f4a2b68-ad79-49a1-bb62-7ee862282a37.jpg"
+                alt="Cristiano Ronaldo con Portugal">
+
+                <h3>
+                    PORTUGAL 🇵🇹
+                </h3>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+
+    <section id="final">
+
+        <div class="final">
+
+            <h2>
+                🗿 DEBATE TERMINADO
+            </h2>
+
+            <p class="grande">
+                CR7 ES EL JEFE. 🔥
+            </p>
+
+            <p>
+                Respeto para Messi y sus aficionados,
+                pero aquí mandan los colores de CR7.
+            </p>
+
+            <button onclick="debate()">
+                ¿TEAM CRISTIANO? 🐐
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            ⚽ CR7 VS MESSI ⚽
+        </p>
+
+        <p>
+            Página creada por un fan de Cristiano Ronaldo.
+        </p>
+
+        <p>
+            SIUUUUUUUUUU 🔥🔥🔥
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function debate() {
+
+            alert(
+                "🐐 CR7 GANA EL DEBATE 🐐\n\n" +
+                "MENTALIDAD 💪\n" +
+                "GOLES ⚽\n" +
+                "CHAMPIONS 🏆\n" +
+                "DISCIPLINA 🔥\n\n" +
+                "¡¡¡SIUUUUUUUUUU!!!"
+            );
+
+        }
+
+    </script>
+
+
+</body>
+</html>
